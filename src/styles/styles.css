@@ -1,4 +1,20 @@
+@import "tailwindcss";
+
 body {
-  width: 100%;
+  width: 50%;
   height: 100vh;
+}
+
+.result {
+  margin-top: 30px;
+  padding: 30px 10px;
+  width: 100%;
+  text-align: center;
+  background-color: rgba(209, 226, 248, 0.883);
+  font-weight: bold;
+  color: rgb(43, 43, 43);
+  border-radius: 1px;
+}
+button:hover {
+  opacity: 0.8;
 }

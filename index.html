@@ -8,7 +8,41 @@
   </head>
   <body>
     <header></header>
-    <main></main>
+    <main class="p-3">
+      <form class="flex flex-col align-center justify-center gap-3">
+        <div class="flex flex-row align-center gap-3">
+          <select
+            id="fromCurrency"
+            class="border-b border-indigo-500 outline-none"
+            style="width: 300px"
+          >
+            <option>Choose the base currency</option></select
+          ><input
+            aria-placeholder="1"
+            placeholder="Put the amount"
+            id="amount"
+            class="border-b border-indigo-500 outline-none"
+          />
+        </div>
+        <div>
+          <select
+            id="toCurrency"
+            class="border-b border-indigo-500 outline-none"
+            style="width: 300px"
+          >
+            <option>Choose the target currency</option>
+          </select>
+        </div>
+
+        <button
+          id="convert"
+          type="button"
+          class="btn bg-blue-950 text-white rounded-2xl p-3 cursor-pointer"
+        >
+          Convert
+        </button>
+      </form>
+    </main>
     <script type="module" src="/src/main.ts"></script>
   </body>
 

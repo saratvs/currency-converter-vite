@@ -1,3 +1,5 @@
+import type { CurrencyResponse } from "../types/api";
+
 export async function getCurrency(currency: string = "AED") {
   const apiKey = import.meta.env.VITE_API_KEY;
   const response = await fetch(
@@ -8,8 +10,8 @@ export async function getCurrency(currency: string = "AED") {
     throw new Error(`HTTP Error: ${response.status}`);
   }
 
-  const data = await response.json();
+  const data: CurrencyResponse = await response.json();
 
-  console.log("currency : ", data);
-  return data;
+  console.log("currency : ", data.conversion_rates);
+  return data.conversion_rates;
 }
