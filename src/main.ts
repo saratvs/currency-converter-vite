@@ -25,6 +25,9 @@ convertBtn?.addEventListener("click", async () => {
   if (amountInput?.value === "") {
     amountInput.value = "1";
   }
+  if (!baseCurrency || !targetCurrency) {
+    alert("Make sure you've selected your preferred currencies");
+  }
   finalConversion = await getPairConversion(
     baseCurrency!,
     targetCurrency!,
